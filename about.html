@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=9f0d5a5">
-  <link rel="stylesheet" href="photos.css?v=about-1">
+  <link rel="stylesheet" href="photos.css?v=gallery-links-1">
   <link rel="stylesheet" href="about.css">
   <link rel="icon" type="image/png" href="site-assets/llama-favicon.png">
   <link rel="stylesheet" href="brand.css?v=mobile-1">
@@ -25,7 +25,7 @@
   <main>
     <section class="about-hero">
       <div><p class="eyebrow">Meet the Guides</p><h1>About<br><span>Us</span></h1><p>"Helping people get lost with confidence since 2026."</p></div>
-      <img src="site-assets/about-mission.webp" alt="The Almost Wild adventure guide artwork">
+      <img id="about-mission" src="site-assets/about-mission.webp" alt="The Almost Wild adventure guide artwork">
     </section>
 
     <section class="about-story">
@@ -46,7 +46,7 @@
       <p class="guides-intro">At The Almost Wild, our guides combine outdoor knowledge, questionable judgment, and an impressive ability to sound confident while reading a map upside down. They may not always know exactly where they are, but they do know how to make the journey entertaining.</p>
 
       <article class="guide-feature">
-        <img src="site-assets/about-lead-guide.webp" alt="Captain Almost" loading="lazy">
+        <img id="about-lead-guide" src="site-assets/about-lead-guide.webp" alt="Captain Almost" loading="lazy">
         <div><p class="eyebrow">Meet Our Lead Guide</p><h3>Captain Almost</h3><p class="guide-role">Chief Adventure Officer</p><p>Captain Almost has spent years hiking, camping, skiing, and confidently pointing in the wrong direction.</p><p>His qualifications include:</p>
           <ul><li>Surviving several “short” hikes</li><li>Starting a campfire without reading the instructions</li><li>Carrying enough snacks for an entire search party</li><li>Successfully turning around before things became genuinely concerning</li><li>Owning a compass that he occasionally remembers to use</li></ul>
           <p>His guiding philosophy is simple:</p><blockquote>“If you’re not slightly lost, you’re probably still in the parking lot.”</blockquote>
@@ -54,13 +54,18 @@
       </article>
 
       <div class="guide-grid">
-        <article class="guide-card"><img src="site-assets/about-trail-specialist.webp" alt="Ranger Maybe" loading="lazy"><div><p class="eyebrow">The Trail Specialist</p><h3>Ranger Maybe</h3><p class="guide-role">Expert in Trails, Detours, and Unnecessary Confidence</p><p>Ranger Maybe can identify at least four types of trees and has personally walked past the same trail marker three times without becoming suspicious. She specializes in beginner hikes, scenic routes, and explaining why the difficult path was “probably more rewarding anyway.”</p></div></article>
-        <article class="guide-card"><img src="site-assets/about-winter-specialist.webp" alt="Powder Dan" loading="lazy"><div><p class="eyebrow">The Winter Specialist</p><h3>Powder Dan</h3><p class="guide-role">Skiing and Mountain Conditions Consultant</p><p>Powder Dan knows how to ski, snowboard, layer clothing, and recognize the exact moment when the weather has become a personal attack.</p><p>His recommendations include:</p><ul><li>Wear more layers than you think you need</li><li>Never underestimate Idaho wind</li><li>Bring hand warmers</li><li>Check the mountain conditions</li><li>Do not follow the person who says, “I’ve never tried this before either”</li></ul></div></article>
-        <article class="guide-card"><img src="site-assets/about-gear-expert.webp" alt="Backpack Betty" loading="lazy"><div><p class="eyebrow">The Gear Expert</p><h3>Backpack Betty</h3><p class="guide-role">Director of Equipment and Emergency Snacks</p><p>Backpack Betty believes every adventure can be improved with better organization and at least three additional granola bars. She reviews hiking boots, jackets, backpacks, camping equipment, and any product that claims it is “essential for the outdoors.”</p><p>Her official gear rating system includes:</p><ul><li>Actually useful</li><li>Surprisingly comfortable</li><li>Mostly decorative</li><li>Heavy for no reason</li><li>Could have been replaced by snacks</li></ul></div></article>
+        <article class="guide-card"><img id="about-trail-specialist" src="site-assets/about-trail-specialist.webp" alt="Ranger Maybe" loading="lazy"><div><p class="eyebrow">The Trail Specialist</p><h3>Ranger Maybe</h3><p class="guide-role">Expert in Trails, Detours, and Unnecessary Confidence</p><p>Ranger Maybe can identify at least four types of trees and has personally walked past the same trail marker three times without becoming suspicious. She specializes in beginner hikes, scenic routes, and explaining why the difficult path was “probably more rewarding anyway.”</p></div></article>
+        <article class="guide-card"><img id="about-winter-specialist" src="site-assets/about-winter-specialist.webp" alt="Powder Dan" loading="lazy"><div><p class="eyebrow">The Winter Specialist</p><h3>Powder Dan</h3><p class="guide-role">Skiing and Mountain Conditions Consultant</p><p>Powder Dan knows how to ski, snowboard, layer clothing, and recognize the exact moment when the weather has become a personal attack.</p><p>His recommendations include:</p><ul><li>Wear more layers than you think you need</li><li>Never underestimate Idaho wind</li><li>Bring hand warmers</li><li>Check the mountain conditions</li><li>Do not follow the person who says, “I’ve never tried this before either”</li></ul></div></article>
+        <article class="guide-card"><img id="about-gear-expert" src="site-assets/about-gear-expert.webp" alt="Backpack Betty" loading="lazy"><div><p class="eyebrow">The Gear Expert</p><h3>Backpack Betty</h3><p class="guide-role">Director of Equipment and Emergency Snacks</p><p>Backpack Betty believes every adventure can be improved with better organization and at least three additional granola bars. She reviews hiking boots, jackets, backpacks, camping equipment, and any product that claims it is “essential for the outdoors.”</p><p>Her official gear rating system includes:</p><ul><li>Actually useful</li><li>Surprisingly comfortable</li><li>Mostly decorative</li><li>Heavy for no reason</li><li>Could have been replaced by snacks</li></ul></div></article>
       </div>
+      <div class="gear-photos"><h3>Recommended Gear</h3><div class="related-photo-grid">
+        <figure id="gear-overview"><img src="site-assets/gear-overview.webp" alt="Gear We Recommend" loading="lazy"><figcaption>Gear We Recommend</figcaption></figure>
+        <figure id="gear-essentials"><img src="site-assets/gear-essentials.webp" alt="The Essentials" loading="lazy"><figcaption>The Essentials</figcaption></figure>
+        <figure id="gear-rating"><img src="site-assets/gear-rating.webp" alt="Our Gear Rating System" loading="lazy"><figcaption>Our Gear Rating System</figcaption></figure>
+      </div></div>
     </section>
 
-    <section class="promise-section"><img src="site-assets/about-promise.webp" alt="Our Promise" loading="lazy"><div><p class="eyebrow">Our Promise</p><h2>Our Promise</h2><p>Our guides will help you choose an adventure, prepare for the weather, pack the right gear, avoid preventable mistakes, recognize when it is time for a strategic retreat, and return home with a story worth exaggerating.</p><p>We cannot promise that you will never get lost. We can promise that you will be confident that you are lost.</p></div></section>
+    <section class="promise-section"><img id="about-promise" src="site-assets/about-promise.webp" alt="Our Promise" loading="lazy"><div><p class="eyebrow">Our Promise</p><h2>Our Promise</h2><p>Our guides will help you choose an adventure, prepare for the weather, pack the right gear, avoid preventable mistakes, recognize when it is time for a strategic retreat, and return home with a story worth exaggerating.</p><p>We cannot promise that you will never get lost. We can promise that you will be confident that you are lost.</p></div></section>
   </main>
   <footer class="site-footer"><a class="brand" href="index.html"><img class="brand-logo" src="site-assets/crimson-scream-llama.webp" alt="" width="52" height="52"><span>Dramatic Llamas <em>Local Adventure</em></span></a><span>Have fun. Spend less. Tell better stories.</span></footer>
   <script src="script.js"></script>
