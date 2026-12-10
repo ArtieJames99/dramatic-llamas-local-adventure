@@ -1,17 +1,17 @@
 .vibe-card{overflow:hidden;isolation:isolate}
 .vibe-card::before{content:"";position:absolute;inset:0;background-position:center;background-size:cover;opacity:.34;z-index:-1;transition:transform .3s}
 .vibe-card:hover::before{transform:scale(1.04)}
-.vibe-card:nth-child(1)::before{background-image:url('site-assets/home-outdoor.png')}
-.vibe-card:nth-child(2)::before{background-image:url('site-assets/home-indoor.png')}
-.vibe-card:nth-child(3)::before{background-image:url('site-assets/home-food.png')}
-.vibe-card:nth-child(4)::before{background-image:url('site-assets/home-events.png')}
-.indoor-hero{background-image:linear-gradient(100deg,rgba(23,34,29,.85),rgba(23,34,29,.2)),url('site-assets/indoor-header.png')}
+.vibe-card:nth-child(1)::before{background-image:url('site-assets/home-outdoor.webp')}
+.vibe-card:nth-child(2)::before{background-image:url('site-assets/home-indoor.webp')}
+.vibe-card:nth-child(3)::before{background-image:url('site-assets/home-food.webp')}
+.vibe-card:nth-child(4)::before{background-image:url('site-assets/home-events.webp')}
+.indoor-hero{background-image:linear-gradient(100deg,rgba(23,34,29,.85),rgba(23,34,29,.2)),url('site-assets/indoor-header.webp')}
 .place-photo{display:block;width:calc(100% + 60px);height:250px;object-fit:cover;margin:-30px -30px 28px}
 .original-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:0 clamp(22px,7vw,110px) 90px;background:var(--sage)}
 .original-gallery img{width:100%;aspect-ratio:1;object-fit:cover}
 .hosted-form iframe{display:block;border:0;width:100%;min-height:850px;background:#fff}
 .hosted-form .text-link{margin-top:20px}
-.gallery-hero{background:linear-gradient(100deg,rgba(23,34,29,.9),rgba(23,34,29,.32)),url('site-assets/rexburg-teton-valley.png') center/cover;color:#fff;padding:110px clamp(22px,9vw,140px);min-height:460px}
+.gallery-hero{background:linear-gradient(100deg,rgba(23,34,29,.9),rgba(23,34,29,.32)),url('site-assets/rexburg-teton-valley.webp') center/cover;color:#fff;padding:110px clamp(22px,9vw,140px);min-height:460px}
 .gallery-hero h1{font:700 clamp(60px,10vw,130px)/.88 var(--serif);letter-spacing:-.09em;margin:0}
 .gallery-hero h1 span{color:var(--lime)}
 .gallery-hero>p:last-child{font-size:17px;max-width:520px;margin:30px 0 0}
